@@ -1,0 +1,105 @@
+/* ===== 1. Basic settings ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #f4f7f5;
+}
+
+/* ===== 2. Navbar (screenshot jaisa) ===== */
+.navbar {
+  display: flex;
+  justify-content: center;   /* beech mein */
+  gap: 35px;                 /* links ke beech jagah */
+  padding: 30px;
+  background-color: white;
+}
+
+.navbar a {
+  font-family: "Times New Roman", serif;
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #0a7a43;
+}
+
+.navbar a.active {
+  color: #0a7a43;                      /* jis page par ho woh green */
+  border-bottom: 2px solid #0a7a43;
+}
+
+/* ===== 3. Page heading ===== */
+.page-header {
+  background-color: #0a7a43;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+}
+
+.page-header p {
+  margin-top: 10px;
+}
+
+/* ===== 4. Main content ===== */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;         /* auto = beech mein */
+  padding: 0 20px;
+}
+
+
+/* ===== 5. Scheme boxes (2 x 2) ===== */
+.schemes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.scheme {
+  width: calc(50% - 10px);   /* 1 line mein 2 boxes */
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  border-left: 6px solid #0a7a43;   /* left par green patti */
+}
+
+.scheme h3 {
+  color: #0a7a43;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.scheme p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.button {
+  display: block;
+  width: 220px;
+  margin: 35px auto 0 auto;
+  padding: 13px;
+  background-color: #0a7a43;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #064d2a;
+}

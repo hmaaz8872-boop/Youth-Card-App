@@ -1,0 +1,153 @@
+/* ===== 1. Basic settings ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+a {
+  color: #0a7a43;
+  text-decoration: none;
+}
+
+/* ===== 2. Page layout: left + right ===== */
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left side (green) */
+.left-panel {
+  width: 50%;
+  background-color: #0a7a43;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.left-panel h2 {
+  margin-top: 25px;
+  font-size: 28px;
+}
+
+.left-panel p {
+  margin-top: 10px;
+}
+
+/* Right side (white) */
+.right-panel {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* ===== 3. Debit card ===== */
+.card {
+  width: 280px;
+  height: 175px;
+  background-color: #064d2a;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-number {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* ===== 4. Form ===== */
+.form-box h3 {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #0a7a43;
+  outline: none;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0 20px 0;
+  font-size: 14px;
+}
+
+/* ===== 5. Button ===== */
+.button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  background-color: #0a7a43;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #064d2a;
+}
+
+.bottom-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.small-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #777;
+}
